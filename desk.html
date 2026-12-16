@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Infosys FY25 · AI Build Sprint</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#0e1733;background:#f7f6f0;font:17px/1.5 system-ui}
+main,header{width:min(100% - 36px,1040px);margin:auto}header{padding:24px 0;border-bottom:2px solid;display:flex;justify-content:space-between;align-items:center}
+svg{vertical-align:middle;margin-right:9px}small,label,summary{font:600 13px/1.6 ui-monospace,monospace}h1{font:clamp(35px,6vw,66px)/1.1 Georgia;margin:44px 0 12px;letter-spacing:-.04em}
+form,nav,.split{display:flex;flex-wrap:wrap;align-items:center;gap:14px}form{margin:30px 0 15px;align-items:end}
+label{flex:1}input,button,select{border-radius:5px;border:1px solid #9cabb8;color:inherit;background:white;padding:12px;font:16px system-ui;width:100%;display:block;min-height:48px}
+button{cursor:pointer;background:#263ef0;color:white;border:none;width:120px;font-weight:650}
+a{color:#2236cf;text-underline-offset:4px}nav{font-size:14px;margin-bottom:32px}
+article{background:#0e1733;color:white;padding:28px}article a,article small{color:#cbd4ff}
+h2{font-size:clamp(27px,5vw,44px);margin:8px 0}section{padding:25px;background:white}
+.split{justify-content:space-between;margin-bottom:12px}.row{display:grid;grid-template-columns:145px 1fr 116px;align-items:center;gap:12px;font-size:15px;padding:18px 0;border-top:1px solid #e6eafe}
+.row span{text-align:right;font-variant-numeric:tabular-nums}.track{background:#e6eafe;position:relative;height:16px}.track b,.track i{position:absolute;height:100%;background:#263ef0}.track i{background:#ff6637;height:32px;top:-8px;width:4px}
+footer{margin:20px 0 48px;color:#4c5872;font-size:14px}
+@media(max-width:600px){label{flex:1 1 100%}button{width:100%}.row{grid-template-columns:1fr auto}.track{grid-column:1/-1;grid-row:2}nav{gap:10px}header{font-size:14px}section,article{padding:16px}}
+</style>
+<header><strong><svg width="30" height="30" viewBox="0 0 100 104" aria-hidden="true"><path fill="#263ef0" d="M0 31L50 6L100 31L50 56Z M0 40L50 65L100 40V54L50 79L0 54Z M0 62L50 87L100 62V76L50 101L0 76Z"/></svg>AI Build Sprint</strong><small>01 / 12</small></header>
+<main>
+<h1>Did Infosys beat its forecast?</h1>
+FY25 revenue growth in constant currency · Year ended 31 March 2025
+<form>
+<label>Forecast cutoff<input type="date" name="date" required value="$when"></label>
+<label>View<select name="mode"><option value="snapshot">Forecast only</option><option value="review" $checked>Retrospective</option></select></label>
+<label>Results through (retrospective)<input type="date" name="end" value="$end"></label>
+<button>Apply</button>
+</form>
+<nav>Try a comparison
+<a href="/?mode=review&amp;date=2024-07-31">July 2024</a>
+<a href="/?mode=review&amp;date=2024-10-31">October 2024</a>
+<a href="/?mode=review&amp;date=2025-01-31">January 2025</a>
+<a href="/">Reset</a></nav>
+<article aria-live="polite"><small>$mode · $when</small><h2>$title</h2>$note</article>
+<section><div class="split"><strong>Forecast history</strong><small>$legend</small></div>
+$rows
+<small>Scale 1% to 5% · Most recent first · Dates link to issuer disclosures</small></section>
+<footer>Historical exercise by Himanshu Panwar. The figures are manually transcribed from public releases. The results cutoff is ignored in forecast-only mode. No live market data.</footer>
+</main></html>

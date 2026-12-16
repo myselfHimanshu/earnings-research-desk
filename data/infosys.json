@@ -1,0 +1,31 @@
+[
+  {
+    "published": "2024-04-18",
+    "source": "https://www.infosys.com/investors/reports-filings/quarterly-results/2023-2024/q4/documents/ifrs-usd-press-release.pdf#page=1",
+    "low": "1",
+    "high": "3"
+  },
+  {
+    "published": "2024-07-18",
+    "source": "https://www.infosys.com/investors/reports-filings/quarterly-results/2024-2025/q1/documents/ifrs-usd-press-release.pdf#page=1",
+    "low": "3",
+    "high": "4"
+  },
+  {
+    "published": "2024-10-17",
+    "source": "https://www.infosys.com/investors/reports-filings/quarterly-results/2024-2025/q2/documents/ifrs-usd-press-release.pdf#page=1",
+    "low": "3.75",
+    "high": "4.50"
+  },
+  {
+    "published": "2025-01-16",
+    "source": "https://www.infosys.com/investors/reports-filings/quarterly-results/2024-2025/q3/documents/ifrs-inr-press-release.pdf#page=1",
+    "low": "4.5",
+    "high": "5"
+  },
+  {
+    "published": "2025-04-17",
+    "source": "https://www.infosys.com/investors/reports-filings/quarterly-results/2024-2025/q4/documents/ifrs-usd-press-release.pdf#page=1",
+    "actual": "4.2"
+  }
+]
