@@ -12,9 +12,9 @@ jobs:
       - run: docker compose up --build --detach
       - name: Exercise both modes
         run: |
-          curl -fsS --retry 6 --retry-connrefused http://127.0.0.1:8765/ > /tmp/snapshot
+          curl -fsS --retry 6 --retry-all-errors --retry-delay 1 http://127.0.0.1:8765/ > /tmp/snapshot
           grep -F '3.75–4.50%' /tmp/snapshot
-          ! grep -F '4.2%' /tmp/snapshot
+          if grep -F '4.2%' /tmp/snapshot; then exit 1; fi
           curl -fsS 'http://127.0.0.1:8765/?mode=review&date=2025-01-31' | grep -F 'Below the range'
       - if: always()
         run: docker compose down
