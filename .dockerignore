@@ -4,3 +4,6 @@
 !desk.html
 !data/
 !data/infosys.json
+!uv.lock
+!pyproject.toml
+!.python-version

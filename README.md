@@ -6,15 +6,16 @@ Did Infosys beat its FY25 revenue growth forecast? Pick the forecast date before
 
 ## Run locally
 
-Use Python 3.10 or newer. No dependencies, API keys or model calls.
+[Install uv](https://docs.astral.sh/uv/getting-started/installation/). It manages Python 3.13 and the project environment. No API keys or model calls.
 
 ```sh
 git clone https://github.com/myselfHimanshu/earnings-research-desk.git
 cd earnings-research-desk
-python3 app.py
+uv sync --locked
+uv run app.py
 ```
 
-Open [the research desk](http://127.0.0.1:8765/). Stop with Ctrl+C. On Windows use `py app.py` if needed.
+Open [the research desk](http://127.0.0.1:8765/). Stop with Ctrl+C. The first sync may need internet access to download Python. No manual environment activation is needed.
 
 Alternatively, with Docker Compose running, use `docker compose up --build` from the project folder. Open the same address, then run `docker compose down` to clean up. Run one path at a time.
 
@@ -25,7 +26,7 @@ Alternatively, with Docker Compose running, use `docker compose up --build` from
 3. Select January. Which figure changed? Write a one-sentence correction for an analyst who says the company beat its forecast.
 4. Set the results cutoff to 16 April 2025. A defensible system should withhold the verdict.
 
-Run `python3 -m unittest -v` to check the behavior. The tests cover publication boundaries, order, invalid dates, and omission of future evidence.
+Run `uv run python -m unittest -v` to check the behavior. The tests cover publication boundaries, order, invalid dates, and omission of future evidence.
 
 ## How the checkpoint works
 
